@@ -8,3 +8,5 @@ References used
 4.[sign-up and sign-in](https://clerk.com/docs/references/nextjs/custom-signup-signin-pages)
 5. [Sign-Up](https://clerk.com/docs/components/authentication/sign-up)
 6. [Sign-In](https://clerk.com/docs/components/authentication/sign-in)
+
+7. [Various Bible Books](https://ebible.org/study/?w1=bible&t1=local%3Aamh&v1=JN1_1)
